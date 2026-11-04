@@ -8,7 +8,8 @@ icon: lucide/shield-check
 
 | Version | Supported                 |
 |---------|---------------------------|
-| 0.4.x   | :fontawesome-solid-check: |
+| 0.5.x   | :fontawesome-solid-check: |
+| 0.4.x   | :fontawesome-solid-xmark: |
 | 0.3.x   | :fontawesome-solid-xmark: |
 | 0.2.x   | :fontawesome-solid-xmark: |
 | 0.1.x   | :fontawesome-solid-xmark: |
