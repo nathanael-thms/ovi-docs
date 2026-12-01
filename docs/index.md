@@ -8,6 +8,23 @@ ovi is a lightweight local model server that delivers an ollama‑style develope
 
 ovi is in early development. Core functionality is usable, but the project is evolving rapidly as the runtime and CLI mature.
 
+## Quickstart
+
+```bash
+# 1. Clone and run the automated Linux setup
+git clone https://github.com/nathanael-thms/ovi.git
+cd ovi
+bash setup.sh
+
+# 2. Pull an OpenVINO model from Hugging Face Hub
+ovi add hf OpenVINO/Qwen2.5-Coder-1.5B-Instruct-int4-ov qwen-coder
+
+# 3. Start chatting
+ovi run qwen-coder
+```
+
+See [Install/Update](installation.md) for supported Linux distributions and setup flags.
+
 ## Current Features
 - **Local Execution** — Run raw OpenVINO‑format models directly from your `project_root/models/` directory.
 
