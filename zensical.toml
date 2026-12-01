@@ -20,7 +20,7 @@ site_name = "ovi"
 # meaningful description of the site content for use by search engines.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_description
-site_description = "The documentation for the ovi project"
+site_description = "Documentation for ovi, a lightweight Ollama-style local LLM server and CLI built natively on Intel's OpenVINO runtime for CPU, GPU, and NPU inference."
 
 # The site_author attribute. This is used in the HTML head element.
 #
@@ -37,7 +37,7 @@ site_url = "https://ovi.nattho.com"
 #
 # Read more: https://zensical.org/docs/setup/basics/#copyright
 copyright = """
-Copyright &copy; 2026 Nathanael Thomas —
+Copyright &copy; 2026 <a href="https://nattho.com">Nathanael Thomas</a> —
 <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">
 CC BY-SA 4.0
 </a>
