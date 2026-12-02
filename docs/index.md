@@ -25,6 +25,10 @@ ovi run qwen-coder
 
 See [Install/Update](installation.md) for supported Linux distributions and setup flags.
 
+## Demo
+Real-time response speed (not sped up) running `Qwen2.5-Coder-1.5B-Instruct-int4-ov` on an Intel Raptor Lake iGPU:
+<img width="1000" height="600" alt="demo" src="https://github.com/user-attachments/assets/74f130af-ece0-438e-9411-634a00a8ca94" />
+
 ## Current Features
 - **Local Execution** — Run raw OpenVINO‑format models directly from your `project_root/models/` directory.
 
